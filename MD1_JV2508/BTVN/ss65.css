@@ -1,0 +1,77 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar CSS */
+.navbar{
+    background-color: #4CAF50;
+    color: white;
+    position: relative;
+    padding: 15px;
+}
+
+.navbar-link {
+   position: absolute;
+   right: 10px;
+    top: 15px;
+}
+
+.navbar-link a{
+    text-decoration: none;
+    color: white;
+    margin-left: 10px;
+}
+
+/* Main CSS */
+main section:nth-child(1){
+    background-color: #F4F4F4;
+    text-align: center;
+    padding: 50px 0;
+}
+
+section:nth-child(1) p{
+    margin: 20px 0;
+}
+
+section:nth-child(1) button{
+    padding: 5px 7px;
+    color: white;
+    background-color:  #4CAF50;
+    border: none;
+    border-radius: 5px;
+}
+
+/* main section:nth-child(2){
+    border: 1px solid red;
+}
+
+section:nth-child(2) span{
+    display: inline-block;
+    width: 30%;
+    background-color: #DDDDDD;
+}
+
+section:nth-child(2) .item-1{
+    margin: 0 1.5%;
+}
+
+section:nth-child(2) .item-2{
+   margin: 0 1.5%;
+} */
+
+/* /* Flexbox */
+main section:nth-child(2){
+    display: flex;
+    justify-content: space-evenly;
+}
+
+section:nth-child(2) div{
+    width: 32%;
+    background-color: #DDDDDD;
+    margin:10px 0;
+    padding: 10px 0;
+    text-align: center;
+}
+/* Footer CSS */
